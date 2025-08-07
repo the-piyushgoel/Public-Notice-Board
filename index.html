@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Society Notice Board</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="header">
+    <h1>Society Notice Board</h1>
+    <button class="login-btn" onclick="toggleLogin()">Login</button>
+  </div>
+
+  <div class="container">
+    <!-- Notice Table -->
+    <table id="noticeTable">
+      <thead>
+        <tr>
+          <th>Date Posted</th>
+          <th>Notice</th>
+          <th>Date & Venue</th>
+        </tr>
+      </thead>
+      <tbody id="noticeBody">
+        <!-- Filled by JS -->
+      </tbody>
+    </table>
+
+    <!-- Login Section -->
+    <div id="login-section" style="display: none;">
+      <h2>Admin Login</h2>
+      <input type="password" id="password" placeholder="Enter password"/>
+      <button onclick="verifyPassword()">Login</button>
+      <p id="login-msg" class="error"></p>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="admin-panel" style="display: none;">
+      <h3>Add New Notice</h3>
+      <input type="text" id="message" placeholder="Notice message"/><br/>
+      <input type="text" id="dateVenue" placeholder="Date & Venue"/><br/>
+      <button onclick="addNotice()">Add Notice</button>
+
+      <h3>Delete All Notices</h3>
+      <button onclick="deleteNotices()">Delete All</button>
+      <p id="admin-msg"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
